@@ -306,6 +306,98 @@ nav ul li a:hover::after {
   transition: 0.35s;
 }
 
+/* =========================
+   PROJECTS
+========================= */
+
+.section-subtitle{
+    max-width:700px;
+    margin:0 auto 45px;
+    color:#cfcfcf;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.project-card{
+    width:380px;
+    overflow:hidden;
+}
+
+.project-image{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.project-placeholder{
+    height:200px;
+    border-radius:12px;
+    background:#222;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.project-placeholder i{
+    font-size:70px;
+    color:#4caf50;
+}
+
+.project-status{
+    display:inline-block;
+    padding:8px 16px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:18px;
+}
+
+.completed{
+    background:rgba(76,175,80,.15);
+    color:#4caf50;
+}
+
+.progress{
+    background:rgba(255,193,7,.15);
+    color:#FFC107;
+}
+
+.project-tags{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:20px 0;
+}
+
+.project-tags span{
+    padding:8px 16px;
+    border:2px solid #4caf50;
+    border-radius:50px;
+    color:#4caf50;
+    font-size:14px;
+    font-weight:600;
+}
+
+.project-links{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:25px;
+    flex-wrap:wrap;
+}
+
+.project-links .btn{
+    min-width:145px;
+}
+
+.project-links i{
+    margin-right:8px;
+}
+
 .card:hover {
   transform: translateY(-10px);
   box-shadow:
@@ -336,6 +428,31 @@ nav ul li a:hover::after {
 .card p {
   color: #d6d6d6;
   line-height: 1.8;
+}
+
+.project-tags{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:20px 0;
+}
+
+.project-tags span{
+    padding:8px 16px;
+    border:2px solid #4caf50;
+    border-radius:50px;
+    color:#4caf50;
+    font-size:14px;
+    font-weight:600;
+}
+
+.project-links{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:25px;
+    flex-wrap:wrap;
 }
 
 .skill-icon {
