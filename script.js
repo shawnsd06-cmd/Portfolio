@@ -1,43 +1,49 @@
 const hiddenElements = document.querySelectorAll(".hidden");
 
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
+const revealObserver = new IntersectionObserver(
+    (entries) => {
+        entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+            }
+        });
+    },
+    {
+        threshold: 0.15,
+    }
+);
 
-        if(entry.isIntersecting){
-            entry.target.classList.add("show");
-        }
-
-    });
+hiddenElements.forEach((element) => {
+    revealObserver.observe(element);
 });
 
-hiddenElements.forEach((el) => observer.observe(el));
-
-const sections = document.querySelectorAll("section");
+const sections = document.querySelectorAll("section[id]");
 const navLinks = document.querySelectorAll(".nav-link");
 
-const navObserver = new IntersectionObserver((entries) => {
+function updateActiveLink() {
+    const navbar = document.querySelector("nav");
+    const offset = navbar.offsetHeight + 20;
 
-    entries.forEach((entry) => {
+    let currentSection = "";
 
-        if(entry.isIntersecting){
+    sections.forEach((section) => {
+        const top = section.offsetTop - offset;
+        const bottom = top + section.offsetHeight;
 
-            navLinks.forEach((link)=>{
-                link.classList.remove("active");
-
-                if(link.getAttribute("href").substring(1) === entry.target.id){
-                    link.classList.add("active");
-                }
-
-            });
-
+        if (window.scrollY >= top && window.scrollY < bottom) {
+            currentSection = section.id;
         }
-
     });
 
-},{
-    threshold:0.55
-});
+    navLinks.forEach((link) => {
+        link.classList.remove("active");
 
-sections.forEach((section)=>{
-    navObserver.observe(section);
-});
+        if (link.getAttribute("href") === "#" + currentSection) {
+            link.classList.add("active");
+        }
+    });
+}
+
+window.addEventListener("scroll", updateActiveLink);
+window.addEventListener("load", updateActiveLink);
+window.addEventListener("resize", updateActiveLink);
