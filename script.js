@@ -17,30 +17,23 @@ hiddenElements.forEach((element) => {
     revealObserver.observe(element);
 });
 
-const sections = document.querySelectorAll("section[id]");
-const navLinks = document.querySelectorAll(".nav-link");
-
 function updateActiveLink() {
     const navbar = document.querySelector("nav");
-    const offset = navbar.offsetHeight + 20;
+    const offset = navbar.offsetHeight + 120;
 
-    let currentSection = "";
+    let currentSection = sections[0].id;
 
     sections.forEach((section) => {
-        const top = section.offsetTop - offset;
-        const bottom = top + section.offsetHeight;
-
-        if (window.scrollY >= top && window.scrollY < bottom) {
+        if (window.scrollY >= section.offsetTop - offset) {
             currentSection = section.id;
         }
     });
 
     navLinks.forEach((link) => {
-        link.classList.remove("active");
-
-        if (link.getAttribute("href") === "#" + currentSection) {
-            link.classList.add("active");
-        }
+        link.classList.toggle(
+            "active",
+            link.getAttribute("href") === "#" + currentSection
+        );
     });
 }
 
