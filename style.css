@@ -429,34 +429,26 @@ nav ul li a:hover::after {
   margin-bottom: 18px;
 }
 
-.card p {
-  color: #d6d6d6;
-  line-height: 1.8;
+.card p{
+    color:#d6d6d6;
+    line-height:1.8;
+    margin-bottom:18px;
 }
 
-.project-tags {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 20px 0;
+.project-tags{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:16px 0;
 }
 
-.project-tags span {
-  padding: 8px 16px;
-  border: 2px solid #4caf50;
-  border-radius: 50px;
-  color: #4caf50;
-  font-size: 14px;
-  font-weight: 600;
-}
-
-.project-links {
-  display: flex;
-  justify-content: center;
-  gap: 15px;
-  margin-top: 25px;
-  flex-wrap: wrap;
+.project-links{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:16px;
+    flex-wrap:wrap;
 }
 
 .skill-icon {
@@ -683,6 +675,7 @@ footer {
     flex-direction: column;
     gap: 20px;
     padding: 20px;
+    
   }
 
   nav ul {
@@ -690,6 +683,10 @@ footer {
     flex-wrap: wrap;
     gap: 20px;
   }
+
+section{
+    scroll-margin-top:120px;
+}
 
   .hero {
     flex-direction: column;
