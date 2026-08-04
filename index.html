@@ -2,18 +2,25 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>Shawn Michael | Portfolio</title>
 
     <link rel="stylesheet" href="style.css" />
 
+    <!-- Google Font -->
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
+
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Font Awesome -->
 
     <link
       rel="stylesheet"
@@ -22,275 +29,483 @@
   </head>
 
   <body>
+    <!-- Background -->
+
     <div class="background-blur blur1"></div>
     <div class="background-blur blur2"></div>
 
-    <nav>
-      <div class="logo">Shawn Michael</div>
+    <!-- Navigation -->
 
-      <ul>
-        <li><a href="#hero" class="nav-link">Home</a></li>
-        <li><a href="#about" class="nav-link">About Me</a></li>
-        <li><a href="#skills" class="nav-link">Skills</a></li>
-        <li><a href="#projects" class="nav-link">Projects</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
+    <nav>
+      <a href="#hero" class="logo"> Shawn <span>Michael</span> </a>
+
+      <ul class="nav-menu">
+        <li>
+          <a href="#hero" class="nav-link"> Home </a>
+        </li>
+
+        <li>
+          <a href="#about" class="nav-link"> About </a>
+        </li>
+
+        <li>
+          <a href="#skills" class="nav-link"> Skills </a>
+        </li>
+
+        <li>
+          <a href="#projects" class="nav-link"> Projects </a>
+        </li>
+
+        <li>
+          <a href="#contact" class="nav-link"> Contact </a>
+        </li>
       </ul>
+
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle Theme">
+        🌙
+      </button>
     </nav>
 
     <section class="hero hidden" id="hero">
-      <div class="hero-left">
-        <img src="images/profile.png" alt="Shawn Michael" class="profile-pic" />
-      </div>
+      <div class="hero-container">
+        <!-- Left -->
 
-      <div class="hero-right">
-        <h1>Hi, I'm <span>Shawn</span></h1>
-
-        <h2>Learning Web Development for Fun</h2>
-
-        <p class="hero-text">
-          Building modern, responsive, and user-friendly websites while
-          continuously learning new technologies.
-        </p>
-
-        <div class="tech-stack">
-          <span>HTML</span>
-          <span>CSS</span>
-          <span>JavaScript</span>
-        </div>
-
-        <div class="hero-buttons">
-          <a href="#projects" class="btn primary-btn"> View Projects </a>
-
-          <a href="#contact" class="btn secondary-btn"> Contact Me </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section about hidden" id="about">
-      <h2>About Me</h2>
-
-      <p>
-        Hi! I'm <span>Shawn Michael</span>, an aspiring Front-End Web Developer
-        from the Philippines. I enjoy creating clean, responsive, and
-        user-friendly websites while continuously improving my skills through
-        practice and hands-on projects.
-      </p>
-
-      <p>
-        I'm currently learning <span>HTML</span>, <span>CSS</span>, and
-        <span>JavaScript</span>. Every project I complete strengthens my
-        understanding of web development and motivates me to explore new
-        technologies and better coding practices.
-      </p>
-
-      <p>
-        Outside of programming, I enjoy playing basketball, learning guitar, and
-        gaming. These hobbies have taught me discipline, creativity, patience,
-        and perseverance— qualities that I also bring into every website I
-        build.
-      </p>
-
-      <p>
-        This portfolio represents my journey as a developer. As I continue
-        learning and building more projects, I'll keep updating this website to
-        showcase my growth, achievements, and the skills I've developed along
-        the way.
-      </p>
-    </section>
-
-    <section class="section hidden" id="skills">
-      <h2>My Skills</h2>
-
-      <div class="cards">
-        <div class="card">
-          <i class="fa-brands fa-html5 skill-icon"></i>
-
-          <h3>HTML</h3>
-
-          <p>
-            The first language I learned. I use HTML to build the structure and
-            content of every website I create.
-          </p>
-
-          <div class="skill-tags">
-            <span>HTML5</span>
-            <span>Semantic</span>
-            <span>Forms</span>
-          </div>
-        </div>
-
-        <div class="card">
-          <i class="fa-brands fa-css3-alt skill-icon"></i>
-
-          <h3>CSS</h3>
-
-          <p>
-            I enjoy designing clean, responsive layouts and creating modern user
-            interfaces with Flexbox, Grid, and animations.
-          </p>
-
-          <div class="skill-tags">
-            <span>Flexbox</span>
-            <span>Grid</span>
-            <span>Responsive</span>
-          </div>
-        </div>
-
-        <div class="card">
-          <i class="fa-brands fa-js skill-icon"></i>
-
-          <h3>JavaScript</h3>
-
-          <p>
-            I'm currently learning JavaScript to build interactive websites and
-            dynamic web applications.
-          </p>
-
-          <div class="skill-tags">
-            <span>Variables</span>
-            <span>DOM</span>
-            <span>Events</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section hidden" id="projects">
-      <h2>Projects</h2>
-
-      <p class="section-subtitle">
-        Every project here represents another step in my web development
-        journey. I'm continuously building, improving, and learning through
-        hands-on practice.
-      </p>
-
-      <div class="cards">
-        <div class="card project-card">
+        <div class="hero-image">
           <img
-            src="images/portfolio-preview.png"
-            alt="Portfolio Preview"
+            src="images/profile.png"
+            alt="Shawn Michael"
+            class="profile-pic"
+          />
+        </div>
+
+        <!-- Right -->
+
+        <div class="hero-content">
+          <p class="hero-intro">Hello, I'm</p>
+
+          <h1>Shawn <span>Michael</span></h1>
+
+          <h2>Front-End Web Developer in Progress</h2>
+
+          <p class="hero-description">
+            Passionate about creating clean, responsive, and interactive
+            websites. Every project I build is another step toward becoming a
+            better developer.
+          </p>
+
+          <!-- Tech Stack -->
+
+          <div class="tech-stack">
+            <span>
+              <i class="fa-brands fa-html5"></i>
+              HTML
+            </span>
+
+            <span>
+              <i class="fa-brands fa-css3-alt"></i>
+              CSS
+            </span>
+
+            <span>
+              <i class="fa-brands fa-js"></i>
+              JavaScript
+            </span>
+          </div>
+
+          <!-- Buttons -->
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn primary-btn">
+              <i class="fa-solid fa-code"></i>
+
+              View Projects
+            </a>
+
+            <a href="#contact" class="btn secondary-btn">
+              <i class="fa-solid fa-paper-plane"></i>
+
+              Contact Me
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about hidden" id="about">
+      <div class="about-container">
+        <!-- Left -->
+
+        <div class="about-image">
+          <img src="images/profile.png" alt="About Shawn" />
+        </div>
+
+        <!-- Right -->
+
+        <div class="about-content">
+          <p class="section-tag">About Me</p>
+
+          <h2>Turning Curiosity Into <span>Code</span></h2>
+
+          <p>
+            Hi! I'm <strong>Shawn Michael</strong>, an aspiring Front-End Web
+            Developer from the Philippines. I enjoy building modern, responsive,
+            and user-friendly websites while continuously improving my skills
+            through hands-on projects.
+          </p>
+
+          <p>
+            I'm currently focused on learning
+            <strong>HTML</strong>, <strong>CSS</strong>, and
+            <strong>JavaScript</strong>. Every project I finish helps me become
+            more confident and pushes me to explore better coding practices.
+          </p>
+
+          <p>
+            Outside programming, I enjoy basketball, gaming, and playing the
+            guitar. These hobbies continue to teach me creativity, patience,
+            discipline, and perseverance—qualities that I also bring into every
+            website I build.
+          </p>
+
+          <!-- About Cards -->
+
+          <div class="about-info">
+            <div class="about-card">
+              <i class="fa-solid fa-code"></i>
+
+              <h3>Learning</h3>
+
+              <p>HTML, CSS & JavaScript</p>
+            </div>
+
+            <div class="about-card">
+              <i class="fa-solid fa-laptop-code"></i>
+
+              <h3>Projects</h3>
+
+              <p>Portfolio & JavaScript Apps</p>
+            </div>
+
+            <div class="about-card">
+              <i class="fa-solid fa-graduation-cap"></i>
+
+              <h3>Education</h3>
+
+              <p>STI College</p>
+            </div>
+
+            <div class="about-card">
+              <i class="fa-solid fa-location-dot"></i>
+
+              <h3>Location</h3>
+
+              <p>Philippines</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills hidden" id="skills">
+      <p class="section-tag">My Skills</p>
+
+      <h2>Technologies I'm <span>Learning</span></h2>
+
+      <p class="skills-subtitle">
+        Every project helps me improve my knowledge and confidence in modern web
+        development.
+      </p>
+
+      <div class="skills-grid">
+        <!-- HTML -->
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fa-brands fa-html5"></i>
+
+            <span class="skill-name">HTML</span>
+          </div>
+
+          <p class="skill-description">
+            Building semantic and accessible web pages using modern HTML5.
+          </p>
+
+          <div class="skill-bar">
+            <div class="skill-progress" style="width: 90%"></div>
+          </div>
+
+          <span class="skill-percent"> 90% </span>
+        </div>
+
+        <!-- CSS -->
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fa-brands fa-css3-alt"></i>
+
+            <span class="skill-name">CSS</span>
+          </div>
+
+          <p class="skill-description">
+            Creating responsive layouts using Flexbox, Grid, transitions, and
+            animations.
+          </p>
+
+          <div class="skill-bar">
+            <div class="skill-progress" style="width: 85%"></div>
+          </div>
+
+          <span class="skill-percent"> 85% </span>
+        </div>
+
+        <!-- JavaScript -->
+
+        <div class="skill-card">
+          <div class="skill-header">
+            <i class="fa-brands fa-js"></i>
+
+            <span class="skill-name">JavaScript</span>
+          </div>
+
+          <p class="skill-description">
+            Learning DOM manipulation, events, and interactive web applications.
+          </p>
+
+          <div class="skill-bar">
+            <div class="skill-progress" style="width: 45%"></div>
+          </div>
+
+          <span class="skill-percent"> 45% </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects hidden" id="projects">
+      <p class="section-tag">My Projects</p>
+
+      <h2>Things I've <span>Built</span></h2>
+
+      <p class="projects-subtitle">
+        Projects that showcase my progress and creativity while learning
+        front-end web development.
+      </p>
+
+      <div class="projects-grid">
+        <!-- Calculator -->
+
+        <div class="project-card">
+          <img
+            src="images/calculator.png"
+            alt="Lyric Calculator"
             class="project-image"
           />
 
-          <div class="project-status completed">Completed</div>
+          <div class="project-content">
+            <span class="project-status completed"> ✔ Completed </span>
 
-          <h3>Personal Portfolio</h3>
+            <h3 class="project-title">Calculator</h3>
 
-          <div class="project-tags">
-            <span>HTML</span>
-            <span>CSS</span>
-            <span>JavaScript</span>
-          </div>
+            <p class="project-description">
+              A fully functional calculator built with JavaScript featuring a
+              hidden Taylor Swift easter egg. When a calculation is completed,
+              the calculator transforms into a synchronized lyric player.
+            </p>
 
-          <p>
-            My first portfolio website built completely from scratch while
-            learning front-end web development. I'll continue improving it as I
-            gain more experience and add future projects.
-          </p>
+            <div class="project-tags">
+              <span>HTML</span>
 
-          <div class="project-links">
-            <a
-              href="https://github.com/shawnsd06-cmd/Portfolio"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn secondary-btn"
-            >
-              <i class="fa-brands fa-github"></i>
-              GitHub
-            </a>
+              <span>CSS</span>
 
-            <a
-              href="https://shawnsd06-cmd.github.io/Portfolio/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn primary-btn"
-            >
-              <i class="fa-solid fa-arrow-up-right-from-square"></i>
-              Live Demo
-            </a>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="project-buttons">
+              <a
+                href="https://shawnsd06-cmd.github.io/Calculator/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn primary-btn"
+              >
+                <i class="fa-solid fa-play"></i>
+
+                Live Demo
+              </a>
+
+              <a
+                href="https://github.com/shawnsd06-cmd/Calculator"
+                class="btn secondary-btn"
+              >
+                <i class="fa-brands fa-github"></i>
+
+                GitHub
+              </a>
+            </div>
           </div>
         </div>
 
-        <div class="card project-card">
+        <!-- Portfolio -->
+
+        <div class="project-card">
+          <img
+            src="images/portfolio.png"
+            alt="Portfolio"
+            class="project-image"
+          />
+
+          <div class="project-content">
+            <span class="project-status completed"> ✔ Completed </span>
+
+            <h3 class="project-title">Personal Portfolio</h3>
+
+            <p class="project-description">
+              A responsive portfolio website built to showcase my projects,
+              skills, and development journey. Designed with modern UI,
+              animations, and Dark/Light Mode.
+            </p>
+
+            <div class="project-tags">
+              <span>HTML</span>
+
+              <span>CSS</span>
+
+              <span>JavaScript</span>
+            </div>
+
+            <div class="project-buttons">
+              <a
+                href="https://shawnsd06-cmd.github.io/Portfolio/"
+                class="btn primary-btn"
+              >
+                <i class="fa-solid fa-globe"></i>
+
+                Live Demo
+              </a>
+
+              <a
+                href="https://github.com/shawnsd06-cmd/Portfolio"
+                class="btn secondary-btn"
+              >
+                <i class="fa-brands fa-github"></i>
+
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coming Soon -->
+
+        <div class="project-card">
           <div class="project-placeholder">
             <i class="fa-solid fa-code"></i>
           </div>
 
-          <div class="project-status progress">In Progress</div>
+          <div class="project-content">
+            <span class="project-status progress"> 🚧 In Progress </span>
 
-          <h3>Next Project</h3>
+            <h3 class="project-title">More Projects Coming Soon</h3>
 
-          <div class="project-tags">
-            <span>JavaScript</span>
-            <span>Responsive</span>
+            <p class="project-description">
+              I'm currently learning more JavaScript and plan to build more
+              interactive applications, games, and web tools that will be added
+              here soon.
+            </p>
+
+            <div class="project-tags">
+              <span>Learning</span>
+
+              <span>JavaScript</span>
+            </div>
           </div>
-
-          <p>
-            My next goal is to build a fully interactive web application using
-            JavaScript while continuing to improve my UI design and responsive
-            layout skills.
-          </p>
         </div>
       </div>
     </section>
 
-    <section class="section hidden" id="contact">
-      <h2>Contact Me</h2>
+    <section class="contact hidden" id="contact">
+      <p class="section-tag">Contact</p>
 
-      <p class="section-subtitle">
-        Feel free to connect with me through any of the platforms below. I'm
-        always open to learning, collaborating, and meeting new people.
+      <h2>Let's <span>Connect</span></h2>
+
+      <p class="contact-subtitle">
+        Whether it's collaboration, feedback, or simply saying hello—my inbox is
+        always open.
       </p>
 
-      <div class="social-buttons">
+      <div class="contact-grid">
+        <!-- Facebook -->
+
         <a
           href="https://www.facebook.com/Shawnnnnn11"
           target="_blank"
-          rel="noopener noreferrer"
-          class="social-icon"
+          class="contact-card"
         >
           <i class="fa-brands fa-facebook-f"></i>
+
+          <h3>Facebook</h3>
+
+          <p>@Shawnnnnn11</p>
         </a>
+
+        <!-- Instagram -->
 
         <a
           href="https://www.instagram.com/_shawnn.xi/"
           target="_blank"
-          rel="noopener noreferrer"
-          class="social-icon"
+          class="contact-card"
         >
           <i class="fa-brands fa-instagram"></i>
+
+          <h3>Instagram</h3>
+
+          <p>@_shawnn.xi</p>
         </a>
+
+        <!-- GitHub -->
 
         <a
           href="https://github.com/shawnsd06-cmd"
           target="_blank"
-          rel="noopener noreferrer"
-          class="social-icon"
+          class="contact-card"
         >
           <i class="fa-brands fa-github"></i>
+
+          <h3>GitHub</h3>
+
+          <p>shawnsd06-cmd</p>
         </a>
+
+        <!-- TikTok -->
 
         <a
           href="https://www.tiktok.com/@ivyyy.yearnsalot"
           target="_blank"
-          rel="noopener noreferrer"
-          class="social-icon"
+          class="contact-card"
         >
           <i class="fa-brands fa-tiktok"></i>
+
+          <h3>TikTok</h3>
+
+          <p>@ivyyy.yearnsalot</p>
         </a>
       </div>
 
       <div class="back-to-top">
-        <a href="#hero">
+        <a href="#hero" aria-label="Back to top">
           <i class="fa-solid fa-chevron-up"></i>
 
-          <span>Back to Top</span>
+          <span> Back to Top </span>
         </a>
       </div>
     </section>
 
     <footer>
-      <p>© 2026 Shawn Michael. Built with HTML, CSS & JavaScript.</p>
+      <div class="footer-content">
+        <h3>Shawn <span>Michael</span></h3>
+
+        <p>Built with HTML, CSS & JavaScript.</p>
+
+        <small> © 2026 Shawn Michael. All Rights Reserved. </small>
+      </div>
     </footer>
 
     <script src="script.js"></script>
